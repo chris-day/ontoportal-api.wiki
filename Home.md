@@ -20,9 +20,9 @@ OntoPortal is a platform for hosting and accessing biomedical ontologies. Its RE
 - **Operations**: pagination, errors, testing, release strategy, contribution.
 
 ## Quick links
-- Getting Started
-- OpenAPI Specification
-- Endpoint Guides
-- Usage Patterns
-- Client SDK Documentation
-- Data and Semantics
+- [Getting Started](Getting-Started)
+- [OpenAPI Specification](OpenAPI-Specification)
+- [Endpoint Guides - Ontologies](Endpoint-Guides-Ontologies)
+- [Usage Patterns](Usage-Patterns)
+- [Client SDK Documentation](Client-SDK-Documentation)
+- [Data and Semantics](Data-and-Semantics)
