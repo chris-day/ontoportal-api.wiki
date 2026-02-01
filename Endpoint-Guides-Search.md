@@ -1,5 +1,16 @@
 # Endpoint Guide: Search
 
+## Intro
+Back to the endpoint index: [Endpoint Guides](Endpoint-Guides).
+
+## Python SDK quickstart
+Need setup help? See [Python SDK Quickstart](Python-SDK-Quickstart). Minimal init:
+```python
+from ontoportal_client import ClientConfig, OntoPortalClient
+
+client = OntoPortalClient(ClientConfig(api_key="YOUR_KEY"))
+```
+
 ## Purpose
 Explain full-text term search across ontologies.
 
@@ -9,6 +20,16 @@ Explain full-text term search across ontologies.
 ## Example request
 ```bash
 curl "https://data.bioontology.org/search?q=melanoma&apikey=YOUR_KEY"
+```
+
+## Python example (ontoportal-client)
+```python
+from ontoportal_client import ClientConfig, OntoPortalClient
+
+config = ClientConfig(api_key="YOUR_KEY")
+client = OntoPortalClient(config)
+
+results = client.search("melanoma", require_exact_match=False)
 ```
 
 ## Example response (simplified)

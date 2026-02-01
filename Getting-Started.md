@@ -36,14 +36,8 @@ source .venv/bin/activate
 pip install requests
 ```
 
-### Node.js
-```bash
-npm init -y
-npm install axios
-```
-
-### Java
-Use an HTTP client such as `java.net.http.HttpClient` (JDK 11+).
+### Other languages
+If you are not using the Python SDK, any HTTP client can call the REST API directly. Use the curl examples on this page as a reference for request structure.
 
 ## Notes on rate limits
 The platform enforces rate limits. Practical guidance is to monitor response time and reduce concurrency for heavy endpoints like Annotator and Recommender. See NCBO guidance: `https://www.bioontology.org/wiki/Annotator_Optimizing_and_Troublehooting`.

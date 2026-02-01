@@ -1,5 +1,16 @@
 # Endpoint Guide: Ontologies
 
+## Intro
+Back to the endpoint index: [Endpoint Guides](Endpoint-Guides).
+
+## Python SDK quickstart
+Need setup help? See [Python SDK Quickstart](Python-SDK-Quickstart). Minimal init:
+```python
+from ontoportal_client import ClientConfig, OntoPortalClient
+
+client = OntoPortalClient(ClientConfig(api_key="YOUR_KEY"))
+```
+
 ## Purpose
 Describe how to list and retrieve ontology metadata, submissions, and related resources.
 
@@ -9,6 +20,17 @@ Describe how to list and retrieve ontology metadata, submissions, and related re
 ## Example request
 ```bash
 curl "https://data.bioontology.org/ontologies?apikey=YOUR_KEY"
+```
+
+## Python example (ontoportal-client)
+```python
+from ontoportal_client import ClientConfig, OntoPortalClient
+
+config = ClientConfig(api_key="YOUR_KEY")
+client = OntoPortalClient(config)
+
+ontologies = client.list_ontologies()
+ncit = client.get_ontology("NCIT")
 ```
 
 ## Example response (simplified)

@@ -4,6 +4,8 @@
 - [Getting Started](Getting-Started)
 - [Architecture Overview](Architecture-Overview)
 - [OpenAPI Specification](OpenAPI-Specification)
+- [Python SDK Quickstart](Python-SDK-Quickstart)
+- [Endpoint Guides](Endpoint-Guides)
 - [Endpoint Guides - Ontologies](Endpoint-Guides-Ontologies)
 - [Endpoint Guides - Classes](Endpoint-Guides-Classes)
 - [Endpoint Guides - Search](Endpoint-Guides-Search)

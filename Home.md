@@ -7,7 +7,7 @@ This wiki provides a complete developer portal for the OntoPortal/BioPortal REST
 OntoPortal is a platform for hosting and accessing biomedical ontologies. Its REST API exposes ontologies, classes (concepts), mappings, annotations, and recommendations as hypermedia-linked resources. Official API docs: `https://data.bioontology.org/documentation`.
 
 ## What this project delivers
-- A reusable client SDK (Python, Node.js, Java) for the OntoPortal/BioPortal REST API.
+- A reusable client SDK (Python) for the OntoPortal/BioPortal REST API.
 - A complete OpenAPI 3.1 specification with modeled schemas, parameters, and hypermedia behavior.
 
 ## How this wiki is organized
@@ -22,7 +22,8 @@ OntoPortal is a platform for hosting and accessing biomedical ontologies. Its RE
 ## Quick links
 - [Getting Started](Getting-Started)
 - [OpenAPI Specification](OpenAPI-Specification)
-- [Endpoint Guides - Ontologies](Endpoint-Guides-Ontologies)
+- [Python SDK Quickstart](Python-SDK-Quickstart)
+- [Endpoint Guides](Endpoint-Guides)
 - [Usage Patterns](Usage-Patterns)
 - [Client SDK Documentation](Client-SDK-Documentation)
 - [Data and Semantics](Data-and-Semantics)

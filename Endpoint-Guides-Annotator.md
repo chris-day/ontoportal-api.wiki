@@ -1,5 +1,16 @@
 # Endpoint Guide: Annotator
 
+## Intro
+Back to the endpoint index: [Endpoint Guides](Endpoint-Guides).
+
+## Python SDK quickstart
+Need setup help? See [Python SDK Quickstart](Python-SDK-Quickstart). Minimal init:
+```python
+from ontoportal_client import ClientConfig, OntoPortalClient
+
+client = OntoPortalClient(ClientConfig(api_key="YOUR_KEY"))
+```
+
 ## Purpose
 Explain how to annotate free text with ontology concepts.
 
@@ -9,6 +20,20 @@ Explain how to annotate free text with ontology concepts.
 ## Example request
 ```bash
 curl "https://data.bioontology.org/annotator?text=Melanoma%20is%20a%20malignant%20tumor&apikey=YOUR_KEY"
+```
+
+## Python example (ontoportal-client)
+```python
+from ontoportal_client import ClientConfig, OntoPortalClient
+
+config = ClientConfig(api_key="YOUR_KEY")
+client = OntoPortalClient(config)
+
+annotations = client.annotator(
+    "Melanoma is a malignant tumor",
+    ontologies=["NCIT"],
+    longest_only=True,
+)
 ```
 
 ## Example response (simplified)

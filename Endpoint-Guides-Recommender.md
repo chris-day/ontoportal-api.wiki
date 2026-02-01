@@ -1,5 +1,16 @@
 # Endpoint Guide: Recommender
 
+## Intro
+Back to the endpoint index: [Endpoint Guides](Endpoint-Guides).
+
+## Python SDK quickstart
+Need setup help? See [Python SDK Quickstart](Python-SDK-Quickstart). Minimal init:
+```python
+from ontoportal_client import ClientConfig, OntoPortalClient
+
+client = OntoPortalClient(ClientConfig(api_key="YOUR_KEY"))
+```
+
 ## Purpose
 Explain how to rank ontologies relevant to a text or keyword list.
 
@@ -9,6 +20,19 @@ Explain how to rank ontologies relevant to a text or keyword list.
 ## Example request (keywords)
 ```bash
 curl "https://data.bioontology.org/recommender?input=melanoma,tumor,melanocyte&input_type=2&apikey=YOUR_KEY"
+```
+
+## Python example (ontoportal-client)
+```python
+from ontoportal_client import ClientConfig, OntoPortalClient
+
+config = ClientConfig(api_key="YOUR_KEY")
+client = OntoPortalClient(config)
+
+recommendations = client.recommender(
+    "melanoma,tumor,melanocyte",
+    input_type=2,
+)
 ```
 
 ## Example response (simplified)
